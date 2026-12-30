@@ -1,0 +1,6 @@
+Weekend footfall is 49% higher than on weekdays.
+Baseline: queues drive away 1312 customers per quarter (9.7% of arrivals).
+Baseline: empty shelves cost INR 108k of sales per quarter, 95% of it in Premium.
+Best alternative: All three combined, +INR 93k per quarter (5th-95th percentile: +73k to +112k), beating the baseline in 100% of runs.
+Weekend snack promo loses INR 17k per quarter on its own.
+The three levers alone add up to +51k, but together they deliver +93k.
