@@ -77,10 +77,6 @@ Instead of testing a few fixed ideas, `sweepProfit.m` runs a grid of simulations
 
 **MATLAB Online (free):** click the badge above, open `main.m`, press **Run**. It takes about two minutes, inside the free tier's 15-minute continuous compute limit.
 
-**Desktop MATLAB:** clone the repo, open `main.m`, press **Run**. Needs R2021a or newer. The simulation uses base MATLAB only. The GIF export uses `rgb2ind` from the Image Processing Toolbox.
-
-**GNU Octave:** `main.m` runs the simulation and writes `results/summary.csv`, `results/summary.md` and `results/headlines.txt`. The dashboard, 3D landscape and GIFs need MATLAB.
-
 ### Make it your own
 
 - Change the assumptions in `src/defaultParams.m` (traffic, prices, costs, stock policy).
